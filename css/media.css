@@ -1,0 +1,49 @@
+/* XL */
+@media(max-width:1399px){
+    
+}
+/* LG */
+@media(max-width:1199px){
+   .col-lg-12{
+    width: 100%;
+   }
+   .col-lg-6{
+      width: 100%;
+   }
+   .col-lg-3{
+      width: 50%;
+   }
+   .map{
+      width: 40%;
+      display: flex;
+   }
+   .analytics-content, #chart{
+    margin: 10px;
+   }
+   aside{
+      width: 20%;
+      /* font-size: 12px; */
+   }
+   header,footer,main{
+      width: 80%;
+   }
+}
+/* MD */
+@media(max-width:991px){
+   .col-md-12{
+      width: 100%;
+   }
+   
+}
+/* SM */
+@media(max-width:767px){
+    .col-sm-12{
+      width: 100%;
+    }
+}
+/* XS */
+@media(max-width:575px){
+   .col-xs-12{
+      width: 100%;
+   }
+}
